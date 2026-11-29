@@ -878,6 +878,13 @@
     .cta-names { font-size: clamp(2rem, 9vw, 2.5rem); font-weight: 800; line-height: 1.5; margin-bottom: 4px; }
     .count-num { font-weight: 700; }
     .btn-map { font-weight: 700; }
+    /* ---------- v8: seamless fade (no solid overlay edge), lighter title ---------- */
+    .details-photo::after { content: none; display: none; }
+    .details-photo video.details-vid {
+      -webkit-mask-image: linear-gradient(to bottom, #000 52%, rgba(0,0,0,.6) 66%, rgba(0,0,0,.22) 75%, transparent 82%);
+              mask-image: linear-gradient(to bottom, #000 52%, rgba(0,0,0,.6) 66%, rgba(0,0,0,.22) 75%, transparent 82%);
+    }
+    .details-copy .you { font-size: calc(clamp(1.15rem, 5.2vw, 1.4rem) + 4px); font-weight: 500; line-height: 1.6; letter-spacing: 0; color: var(--ink); }
   </style>
 </head>
 <body>
