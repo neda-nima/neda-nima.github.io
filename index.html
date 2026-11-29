@@ -63,6 +63,14 @@
       src: url("assets/fonts/nastaliq-400-arabic.woff2") format("woff2");
     }
 
+    @font-face {
+      font-family: "IranNastaliq Names";
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url("assets/fonts/irannastaliq-names.woff") format("woff");
+    }
+
     :root {
       --champagne: #f1e6d2;
       --champagne-deep: #e6d7be;
@@ -211,7 +219,7 @@
       padding: 14px 28px;
       border-radius: 999px;
       background: linear-gradient(180deg, #e0c179 0%, #c5a25a 48%, #b08c45 100%);
-      color: #2a2116;
+      color: #1f3d2b;
       font-weight: 600;
       font-size: 15.5px;
       letter-spacing: .02em;
@@ -666,7 +674,7 @@
       padding: 16px 32px;
       border-radius: 999px;
       background: linear-gradient(180deg, #e0c179 0%, #c5a25a 48%, #b08c45 100%);
-      color: #2a2116;
+      color: #1f3d2b;
       font-weight: 700;
       font-size: 17px;
       box-shadow:
@@ -840,6 +848,19 @@
     .details .meta-wrap { display: flex; gap: 18px; justify-content: flex-start; }
     .details .botanical-tr { top: calc(var(--ph) - 30px); right: auto; left: -34px; width: min(34vw, 140px); opacity: .8; transform: scaleX(-1) rotate(8deg); }
     .details .botanical-bl { width: min(26vw, 115px); bottom: -22px; left: -22px; }
+    /* ---------- v6: dark-green text, unified poem font, title fully on cream ---------- */
+    :root { --ink: #1f3d2b; --ink-soft: #2c4a37; --muted: #4a6553; }
+    .details-photo video.details-vid {
+      -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 88%);
+              mask-image: linear-gradient(to bottom, #000 60%, transparent 88%);
+    }
+    .details-photo::after { background: linear-gradient(to bottom, transparent 55%, rgba(239,227,205,.6) 76%, #efe3cd 88%, #efe3cd 100%); }
+    .poem-line.p3 { font-family: var(--font-nasta); font-size: clamp(1rem, 4.4vw, 1.15rem); line-height: 2.2; letter-spacing: 0; color: #eadcbc; margin-top: 18px; }
+    .hero-names .hn-2 { font-size: 1.02em; line-height: 1.05; color: #f1dca6; text-shadow: 0 0 1px #f1dca6, 0 2px 14px rgba(0,0,0,.45); }
+    /* names in classic IranNastaliq calligraphy (hero ring + gate) */
+    .hero-names { font-family: "IranNastaliq Names", var(--font-nasta); font-size: clamp(2.85rem, 13.4vw, 3.55rem); line-height: 1.3; padding: 0 28%; }
+    .hero-names .hn-2 { font-size: .95em; line-height: 1; }
+    .gate-names { font-family: "IranNastaliq Names", var(--font-nasta); font-size: clamp(3.6rem, 17vw, 4.6rem); line-height: 1.5; }
   </style>
 </head>
 <body>
