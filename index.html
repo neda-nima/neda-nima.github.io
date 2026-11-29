@@ -802,6 +802,18 @@
     .btn-map svg { width: 23px; height: 23px; }
     .cta-addr { font-size: 17px; line-height: 1.9; }
     .cta-addr strong { font-size: 19px; }
+    /* ---------- v4: details text fully on the light side, one right edge ---------- */
+    .details-photo { width: 56%; }
+    .details-photo video.details-vid {
+      object-position: 50% 22%;
+      -webkit-mask-image: linear-gradient(to right, #000 55%, transparent 92%);
+              mask-image: linear-gradient(to right, #000 55%, transparent 92%);
+    }
+    .details-photo::after { background: linear-gradient(to right, transparent 45%, rgba(241,230,210,.25) 75%, var(--champagne) 100%); }
+    .details-copy { padding-left: 52%; padding-right: 18px; align-items: stretch; text-align: right; }
+    .details-copy > *, .details-copy .meta-block > * { width: 100%; max-width: none; margin-left: 0; text-align: right; align-self: stretch; }
+    .details .wish { max-width: none; }
+    @media (max-width: 374px) { .details-copy { padding-left: 50%; padding-right: 14px; } }
   </style>
 </head>
 <body>
