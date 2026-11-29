@@ -814,6 +814,9 @@
     .details-copy > *, .details-copy .meta-block > * { width: 100%; max-width: none; margin-left: 0; text-align: right; align-self: stretch; }
     .details .wish { max-width: none; }
     @media (max-width: 374px) { .details-copy { padding-left: 50%; padding-right: 14px; } }
+    /* countdown: always روز on the right … ثانیه on the left, independent of inherited direction */
+    .count { direction: ltr !important; flex-direction: row-reverse; justify-content: center; }
+    .count-cell { direction: rtl; }
   </style>
 </head>
 <body>
